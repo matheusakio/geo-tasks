@@ -1,0 +1,15 @@
+{
+  "tabs": { "tasks": "Tarefas", "map": "Mapa", "dashboard": "Dashboard" },
+  "actions": {
+    "newTask": "Nova Tarefa", "edit": "Editar", "delete": "Excluir",
+    "save": "Salvar", "cancel": "Cancelar", "selectLocation": "Selecionar Localização"
+  },
+  "table": { "title": "Título", "priority": "Prioridade", "dueDate": "Entrega", "status": "Status", "actions": "Ações" },
+  "status": { "todo": "A Fazer", "doing": "Fazendo", "done": "Feito" },
+  "priority": { "low": "Baixa", "medium": "Média", "high": "Alta" },
+  "form": { "title": "Título", "description": "Descrição", "dueDate": "Data de Entrega", "location": "Localização" },
+  "messages": { "created": "Tarefa criada!", "updated": "Tarefa atualizada!", "deleted": "Tarefa excluída!" },
+  "search": "Buscar",
+  "filters": { "from": "De", "to": "Até", "open": "Filtros" }
+
+}

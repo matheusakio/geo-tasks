@@ -1,0 +1,15 @@
+{
+  "tabs": { "tasks": "Tasks", "map": "Map", "dashboard": "Dashboard" },
+  "actions": {
+    "newTask": "New Task", "edit": "Edit", "delete": "Delete",
+    "save": "Save", "cancel": "Cancel", "selectLocation": "Select Location"
+  },
+  "table": { "title": "Title", "priority": "Priority", "dueDate": "Due Date", "status": "Status", "actions": "Actions" },
+  "status": { "todo": "To Do", "doing": "Doing", "done": "Done" },
+  "priority": { "low": "Low", "medium": "Medium", "high": "High" },
+  "form": { "title": "Title", "description": "Description", "dueDate": "Due Date", "location": "Location" },
+  "messages": { "created": "Task created!", "updated": "Task updated!", "deleted": "Task deleted!" },
+  "search": "Search",
+  "filters": { "from": "From", "to": "To", "open": "Filters" }
+
+}
