@@ -17,7 +17,7 @@ export function LocationPicker({ open, onClose, onSelect }: any) {
 
   const handleSelect = (coords: any) => {
     setSelected(coords)
-    onSelect(coords) // devolve para o formulário
+    onSelect(coords)
     onClose()
   }
 

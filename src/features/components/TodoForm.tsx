@@ -68,7 +68,7 @@ export function TodoForm({
 
       <DialogContent dividers sx={{ bgcolor: "grey.50" }}>
         <Box sx={{ display: "flex", flexDirection: "column", gap: 2 }}>
-          {/* Título */}
+
           <TextField
             fullWidth
             label={t("form.title")}
@@ -76,8 +76,6 @@ export function TodoForm({
             error={!!errors.title}
             helperText={errors.title?.message}
           />
-
-          {/* Descrição */}
           <TextField
             fullWidth
             multiline
@@ -87,10 +85,7 @@ export function TodoForm({
             error={!!errors.description}
             helperText={errors.description?.message}
           />
-
-          {/* Linha com Prioridade e Status lado a lado */}
           <Box sx={{ display: "flex", gap: 2 }}>
-            {/* Prioridade */}
             <Box sx={{ flex: 1 }}>
               <Controller name="priority" control={control} render={({ field }) => (
                 <TextField
@@ -108,7 +103,7 @@ export function TodoForm({
               )}/>
             </Box>
 
-            {/* Status */}
+
             <Box sx={{ flex: 1 }}>
               <Controller name="status" control={control} render={({ field }) => (
                 <TextField
@@ -127,9 +122,8 @@ export function TodoForm({
             </Box>
           </Box>
 
-          {/* Linha com Data e Localização lado a lado */}
           <Box sx={{ display: "flex", gap: 2 }}>
-            {/* Data de Entrega */}
+
             <Box sx={{ flex: 1 }}>
               <Controller name="dueDate" control={control} render={({ field }) => (
                 <TextField
@@ -143,8 +137,6 @@ export function TodoForm({
                 />
               )}/>
             </Box>
-
-            {/* Localização */}
             <Box sx={{ flex: 1, display: "flex", flexDirection: "column" }}>
               <Button
                 variant="outlined"

@@ -31,7 +31,7 @@ export function TodoTable({
   filters,
   onFiltersChange,
 }: {
-  onEdit: (id: string, data: any) => void; // ← Mudei a assinatura aqui
+  onEdit: (id: string, data: any) => void;
   filters: TodoFilters;
   onFiltersChange: {
     setQ: (v: string) => void;
@@ -89,8 +89,6 @@ export function TodoTable({
           {t("filters.open")}
         </Button>
       </Stack>
-
-      {/* Tabela */}
       <Table
         size={isXs ? "small" : "medium"}
         sx={{
@@ -143,7 +141,7 @@ export function TodoTable({
                 <Stack direction="row" spacing={0.5} justifyContent="flex-end">
                   <IconButton
                     size={isXs ? "small" : "medium"}
-                    onClick={() => onEdit(todo.id, todo)} // ← AQUI: passe todo como segundo parâmetro
+                    onClick={() => onEdit(todo.id, todo)}
                   >
                     <EditIcon fontSize="inherit" />
                   </IconButton>
